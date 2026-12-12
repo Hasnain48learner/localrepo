@@ -1,2 +1,4 @@
 That's a shit right there !
 I am here to learn the git and github
+I am learning from chai and code
+Here we are
