@@ -6,3 +6,4 @@ right -> add -> commit
 Here is the thing
 
 First day in collage
+Seond day in collage 
