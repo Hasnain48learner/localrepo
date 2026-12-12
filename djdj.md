@@ -9,3 +9,5 @@ Here is the thing
 First bug fix
 Second bug fix
 Third bug fix
+
+There is a change
