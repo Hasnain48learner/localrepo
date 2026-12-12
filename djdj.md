@@ -5,4 +5,6 @@ Here we are
 right -> add -> commit
 Here is the thing
 
+
 First bug fix
+Second bug fix
