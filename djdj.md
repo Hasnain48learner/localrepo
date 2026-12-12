@@ -3,3 +3,4 @@ I am here to learn the git and github
 I am learning from chai and code
 Here we are
 right -> add -> commit
+Here is the thing
