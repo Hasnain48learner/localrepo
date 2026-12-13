@@ -5,9 +5,11 @@ Here we are
 right -> add -> commit
 Here is the thing
 
+First change
 
 First bug fix
 Second bug fix
 Third bug fix
 
 There is a change
+There is another change
