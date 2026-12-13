@@ -15,6 +15,5 @@ Third bug fix
 There is a change
 
 
-
-Name = Zeeshan
-Education = BS Nursing
+Karachi is the largest city
+China is the most develop country 
